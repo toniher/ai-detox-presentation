@@ -11,7 +11,7 @@ Dealing with AI at work (and beyond) in a healthier way
 ::::
 
 ::::{container} portada-datos
-Toni Hermoso Pulido · Bioinformatics Core Facility, CRG
+Toni Hermoso Pulido · Bioinformatics Core Technology Unit, CRG
 <!-- TODO: event name and date -->
 ::::
 

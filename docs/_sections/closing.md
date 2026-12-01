@@ -34,5 +34,5 @@ Some tasks stay human, on purpose
 ```
 
 ::::{container} portada-datos
-Toni Hermoso Pulido · Bioinformatics Core Facility, CRG
+Toni Hermoso Pulido · Bioinformatics Core Technology Unit, CRG
 ::::
