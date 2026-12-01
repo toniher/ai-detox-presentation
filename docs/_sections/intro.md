@@ -10,27 +10,33 @@
 :::{container}
 **2022**
 
-ChatGPT brings chatbots to the general public
+[ChatGPT](https://openai.com/index/chatgpt/) brings chatbots to everyone
 :::
 :::{container}
 **2023–24**
 
-Assistants arrive in search, email and office tools
+Assistants in [search](https://blog.google/products/search/generative-ai-google-search-may-2024/), [email and office tools](https://blogs.microsoft.com/blog/2023/03/16/introducing-microsoft-365-copilot-your-copilot-for-work/)
 :::
 :::{container}
 **2025**
 
-Agents: tools that plan and carry out tasks
+First agents: they plan and act, but are [unreliable](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/)
 :::
 :::{container}
-**End of 2026**
+**Dec 2025**
 
-Agents inside our daily work, and AI contributing to many mathematical proofs
+Three new top models in a month: agents start to <span class="mark">[really work](https://medium.com/@NMitchem/something-flipped-in-december-423e8b808262)</span>
+:::
+:::{container}
+**2026**
+
+Agents in our [daily work](https://hbr.org/2026/07/research-how-ai-agents-broaden-the-scope-of-knowledge-work); AI helps [prove theorems](https://en.wikipedia.org/wiki/OpenAI_bulk_release_of_mathematical_papers)
 :::
 ::::
 
 ```{revealjs-notes}
-DRAFT milestones: edit to taste. Emphasis on the last 2-3 years and the agentic turn.
+Late 2025, the jump: Gemini 3 Pro, Claude Opus 4.5 and GPT-5.2 came out within about 24 days (Nov-Dec 2025). Before that, a METR trial (Feb-Jun 2025) found experienced developers were 19% slower with AI tools, while believing they were 20% faster. Andrej Karpathy, who had called agent hype "exaggerated" in October 2025, wrote in early 2026: "Coding agents basically didn't work before December and basically work since". He went from writing 80% of his code by hand in November to 80% by agents in December. By February 2026 about 4% of public GitHub commits came from Claude Code (SemiAnalysis). Costs: CircleCI saw 59% more workflow runs but build success fell to 70.8%, a five-year low. Sources: https://medium.com/@NMitchem/something-flipped-in-december-423e8b808262 and https://newsletter.semianalysis.com/p/claude-code-is-the-inflection-point
+2026: agents spread beyond coding into general office work (HBR, July 2026: workers move from doing tasks to supervising agents). https://hbr.org/2026/07/research-how-ai-agents-broaden-the-scope-of-knowledge-work
 End of 2026, AI and mathematical proofs:
 - Navier–Stokes: on 8 Sep 2026 OpenAI claimed a solution to Navier–Stokes existence and smoothness (with a smooth external force). Priority was disputed: Buckmaster and Alpöge had announced related human results hours earlier. On 6 Oct 2026 OpenAI released 722 manuscripts on open problems (the "mathocalypse"). 3 were retracted within a day and 14 revised; mathematicians question validity, readability and the way they were released. https://en.wikipedia.org/wiki/OpenAI_bulk_release_of_mathematical_papers
 - Generalized Riemann hypothesis: on 20 Nov 2026 Levent Alpöge (Anthropic) posted a proof developed with Claude, formalised in Lean (about 17 million lines). Checked in Lean by other mathematicians and endorsed by the Lean FRO and Mathlib, but not yet fully understood by humans. https://en.wikipedia.org/wiki/Generalized_Riemann_hypothesis

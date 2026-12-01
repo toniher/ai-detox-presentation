@@ -196,7 +196,6 @@ body {
       }
     }
     > div:last-child {
-      flex: 1.5;
       border-top-color: $cobalt;
       &::before { background: $cobalt; width: 0.64em; height: 0.64em; top: -0.4em; }
       p:first-child { color: $cobalt; }
