@@ -21,7 +21,7 @@ Clinical definitions of behavioural addictions (e.g. WHO ICD-11 gaming disorder)
 - The brain can get hooked on getting things done, as with gambling or shopping, and it needs <span class="mark">more and more</span> to feel satisfied
 - Unlike other addictions, society rewards it: "the more you work, the better"
 - About 8% of workers show work addiction (Norway, Hungary)
-- An assistant that never tires means work never has to stop
+- An assistant that never tires means work never has to stop: <span class="circle">“just one more prompt…”</span>
 - <span class="small">[When productivity becomes an addiction](https://www.bbc.com/worklife/article/20200807-when-productivity-becomes-an-addiction), BBC Worklife (2020)</span>
 
 ```{revealjs-notes}

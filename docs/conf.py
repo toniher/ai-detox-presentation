@@ -43,6 +43,7 @@ revealjs_script_plugins = [
 
 # -- HTML output --------------------------------------------------------------
 html_theme = "furo"
+html_favicon = "_static/favicon.ico"  # CRG favicon, from crg.eu
 html_static_path = ["_static"]
 
 myst_enable_extensions = [
