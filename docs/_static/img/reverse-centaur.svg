@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1080" viewBox="50 40 500 540" role="img" aria-labelledby="t">
+<title id="t">Reverse centaur: a horse's head and neck growing out of human hips, running in suit trousers</title>
+<defs>
+  <path id="neck" d="M398 100C370 96 330 120 308 160C290 195 270 240 258 280C254 292 250 302 250 310L360 310C378 288 376 256 368 228C362 210 366 198 378 190L392 150L396 130Z"/>
+  <path id="mane" d="M404 92C376 76 340 80 318 98C296 92 266 92 238 104C262 108 280 114 292 122C268 124 244 136 222 156C248 152 268 152 282 158C262 170 246 186 234 206C254 198 270 196 278 200C268 216 262 234 258 252C270 238 278 226 286 218C294 192 304 168 322 150C334 128 360 110 404 106Z"/>
+  <path id="head" d="M0 0C14 0 30 2 45 4C75 8 110 13 140 21C156 25 168 30 172 40C175 50 172 58 166 62C160 65 152 64 148 62C154 66 156 72 150 77C144 80 136 76 132 72C120 70 105 70 95 70C80 72 68 80 54 81C38 82 26 76 18 66C12 58 8 52 4 46C-4 34 -6 18 0 0Z"/>
+  <path id="ear" d="M-10 2C-18 -14 -26 -32 -24 -46C-14 -40 -2 -24 8 -2Z"/>
+  <path id="seat" d="M246 300L362 304C366 318 362 328 360 334C384 336 412 350 430 374C442 388 444 400 441 410C452 440 462 466 473 491L431 509C420 482 405 452 396 426C372 420 334 404 298 392C274 388 246 376 236 352C230 334 236 314 246 300Z"/>
+  <path id="backleg" d="M300 356C292 398 274 440 264 460C256 474 238 476 224 472C200 474 172 476 148 477L142 429C168 426 192 424 212 423C224 398 240 368 254 338L290 330Z"/>
+  <path id="shoeF" d="M440 510C430 516 430 528 444 531C466 530 494 526 514 521C530 517 536 504 527 496C516 490 498 492 484 496C474 499 466 503 458 507C452 509 446 510 440 510Z"/>
+  <path id="shoeB" d="M136 428C124 430 118 442 116 454C112 472 104 490 102 502C100 514 114 518 122 510C132 498 138 488 140 480Z"/>
+  <clipPath id="cNeck"><use href="#neck"/></clipPath>
+  <clipPath id="cHead"><use href="#head"/></clipPath>
+  <clipPath id="cSeat"><use href="#seat"/></clipPath>
+  <clipPath id="cBack"><use href="#backleg"/></clipPath>
+</defs>
+
+<g fill="none" stroke="#22160f" stroke-linecap="round" stroke-linejoin="round">
+
+  <!-- speed lines and ground shadow -->
+  <g stroke-width="2.6" opacity=".7">
+    <path d="M110 206H186M72 248H170M92 290H176M62 332H156M84 382H150M58 440H104"/>
+    <path d="M282 549H372M252 555H402M236 561H384M262 567H396M296 573H360"/>
+  </g>
+
+  <!-- far leg -->
+  <path d="M148 426L132 430L134 480L150 478Z" fill="#b8322a" stroke-width="2.4"/>
+  <use href="#shoeB" transform="translate(-4 3)" fill="#160e09" stroke="none"/>
+  <use href="#shoeB" fill="#35221a" stroke-width="3"/>
+  <path d="M131 490C127 498 123 504 118 508" stroke="#7a4e33" stroke-width="2.6"/>
+  <use href="#backleg" fill="#1f222a" stroke="none"/>
+  <g clip-path="url(#cBack)"><use href="#backleg" transform="translate(-8 -8)" fill="#2d313b" stroke="none"/></g>
+  <use href="#backleg" stroke-width="3.2"/>
+  <path d="M220 432C228 436 232 444 230 454M232 427C240 431 243 439 241 447M282 384C274 410 266 434 256 454" stroke-width="1.8" opacity=".8"/>
+
+  <!-- neck (the whole torso) -->
+  <use href="#neck" fill="#94511f" stroke="none"/>
+  <g clip-path="url(#cNeck)"><use href="#neck" transform="translate(-14 -10)" fill="#b8692f" stroke="none"/></g>
+  <path d="M368 200C356 222 350 246 352 272M318 176C322 206 328 236 330 270" stroke="#6e3410" stroke-width="1.8" opacity=".55"/>
+  <path d="M300 222l6 8M318 204l5 8M286 252l6 7M332 244l5 8M304 270l5 7M296 240l5 7M340 280l4 7" stroke="#86441a" stroke-width="1.6"/>
+  <use href="#neck" stroke-width="3.2"/>
+
+  <!-- lanyard strap, under the mane -->
+  <path d="M374 196C381 208 382 224 379 240" stroke-width="10.5"/>
+  <path d="M374 196C381 208 382 224 379 240" stroke="#1b2fa8" stroke-width="7"/>
+  <path d="M298 168C320 182 346 196 368 206C374 216 377 228 378 240" stroke-width="13"/>
+  <path d="M298 168C320 182 346 196 368 206C374 216 377 228 378 240" stroke="#2540e8" stroke-width="9.5"/>
+
+  <!-- mane blowing back -->
+  <use href="#mane" fill="#5a2f14" stroke-width="3"/>
+  <path d="M392 96C356 86 300 94 250 104M340 108C300 116 262 132 232 154M312 138C286 156 262 176 244 202M292 176C280 200 270 222 264 244" stroke="#33190a" stroke-width="2"/>
+
+  <!-- near leg and seat, in suit trousers -->
+  <path d="M431 509L474 490L487 497L440 514Z" fill="#b8322a" stroke-width="2.4"/>
+  <use href="#shoeF" transform="translate(0 5)" fill="#160e09" stroke="none"/>
+  <use href="#shoeF" fill="#3a2416" stroke-width="3"/>
+  <path d="M506 500C515 498 522 502 525 507" stroke="#7a4e33" stroke-width="3"/>
+  <path d="M474 503L481 509M481 500L488 506" stroke="#160e09" stroke-width="1.8"/>
+  <use href="#seat" fill="#262a33" stroke="none"/>
+  <g clip-path="url(#cSeat)"><use href="#seat" transform="translate(-10 -9)" fill="#3a3f4b" stroke="none"/></g>
+  <use href="#seat" stroke-width="3.2"/>
+  <g stroke-width="1.8" opacity=".85">
+    <path d="M352 318C354 328 354 336 350 344" stroke-dasharray="3 4"/>
+    <path d="M314 318C324 330 334 338 346 342"/>
+    <path d="M246 334L270 337"/>
+    <path d="M382 418C390 412 398 413 404 420M386 428C394 423 401 425 406 431"/>
+    <path d="M312 390C332 383 352 384 372 392M326 398C344 396 362 400 380 410"/>
+    <path d="M466 478C458 484 448 490 438 494M432 384C437 392 440 400 439 408"/>
+  </g>
+  <path d="M300 318C304 342 326 362 362 380C392 394 412 408 420 424C430 450 442 476 452 502" stroke-width="1.3" opacity=".45"/>
+  <circle cx="258" cy="341" r="2.2" fill="#22160f" stroke="none"/>
+
+  <!-- a tuft of coat over the waistband, then the belt -->
+  <path d="M254 301L258 290L263 299L268 288L273 299L279 291L283 301Z" fill="#94511f" stroke-width="2"/>
+  <path d="M244 296C282 300 326 302 366 300L366 315C326 317 282 315 242 311Z" fill="#2a1c12" stroke-width="3"/>
+  <path d="M262 294h8v22h-8zM302 297h8v21h-8z" fill="#2d313b" stroke-width="2"/>
+  <rect x="334" y="299" width="20" height="17" rx="2.5" stroke="#c9a24a" stroke-width="3.2"/>
+  <path d="M338 307.5H350" stroke="#c9a24a" stroke-width="2.4"/>
+
+  <!-- head -->
+  <g transform="translate(398 104) rotate(36)">
+    <use href="#ear" transform="translate(13 -1)" fill="#94511f" stroke-width="3"/>
+    <use href="#head" fill="#94511f" stroke="none"/>
+    <g clip-path="url(#cHead)">
+      <use href="#head" transform="translate(-4 -7)" fill="#b8692f" stroke="none"/>
+      <ellipse cx="166" cy="54" rx="26" ry="30" fill="#6e3a1c" stroke="none" opacity=".45"/>
+    </g>
+    <path d="M58 9C90 13 122 19 152 28C122 24 90 19 60 15Z" fill="#d58e50" stroke="none"/>
+    <path d="M0 0C14 0 30 2 45 4C75 8 110 13 140 21C156 25 168 30 172 40C175 50 172 58 166 62C160 65 152 64 148 62C154 66 156 72 150 77C144 80 136 76 132 72C120 70 105 70 95 70C80 72 68 80 54 81C38 82 26 76 18 66" stroke-width="3.2"/>
+    <!-- jowl and cheekbone -->
+    <path d="M24 50C46 36 78 44 82 68" stroke-width="2.4"/>
+    <path d="M56 34C78 36 98 40 118 44" stroke-width="1.6" opacity=".6"/>
+    <!-- eye: brow ridge, a sliver of white, a flat stare -->
+    <path d="M24 13C33 6 48 6 59 13" stroke-width="2" opacity=".8"/>
+    <path d="M30 22C36 16 46 15 54 20C48 27 38 28 30 22Z" fill="#1a0f08" stroke="none"/>
+    <path d="M30 22C32 19.5 35 18.5 38 18.5C36 22 33 24 30 22Z" fill="#f3ece1" stroke="none"/>
+    <circle cx="47" cy="19.5" r="2" fill="#fff" stroke="none"/>
+    <path d="M29 22C36 15 47 14 55 20" stroke-width="2.6"/>
+    <path d="M33 26C40 28 48 26 53 22" stroke-width="1.5"/>
+    <!-- nostril, mouth, chin hairs -->
+    <path d="M150 30C158 28 165 34 162 42C160 46 154 46 153 42C157 40 157 35 150 30Z" fill="#2a160a" stroke="none"/>
+    <path d="M145 32C151 26 162 28 166 36" stroke-width="1.8"/>
+    <path d="M170 58C162 61 152 62 141 58C138 60 136 62 137 65" stroke-width="2.2"/>
+    <path d="M146 77l2 6M140 77l0 6M134 74l-1 6" stroke-width="1.2"/>
+    <!-- near ear -->
+    <use href="#ear" fill="#b8692f" stroke="none"/>
+    <path d="M-9 -3C-15 -16 -20 -30 -21 -39C-14 -32 -6 -20 1 -5Z" fill="#6e3615" stroke="none"/>
+    <path d="M-12 -12l4 2M-15 -22l4 2M-18 -31l4 1" stroke="#d9a070" stroke-width="1.2"/>
+    <use href="#ear" stroke-width="3"/>
+  </g>
+
+  <!-- forelock blown back over the poll -->
+  <path d="M412 104C404 88 390 76 366 72C380 82 386 90 388 98C380 92 370 90 358 92C374 98 386 106 396 112Z" fill="#5a2f14" stroke-width="2.6"/>
+
+  <!-- clip and badge, swinging back with the stride -->
+  <rect x="373" y="238" width="10" height="13" rx="2" fill="#c7ccd3" stroke-width="2"/>
+  <g transform="translate(378 251) rotate(14)">
+    <rect x="-20" y="0" width="40" height="54" rx="4" fill="#fbfaf6" stroke-width="2.6"/>
+    <path d="M-20 12V4a4 4 0 0 1 4-4h32a4 4 0 0 1 4 4v8Z" fill="#2540e8" stroke="none"/>
+    <rect x="-5" y="3.5" width="10" height="3" rx="1.5" fill="#fbfaf6" stroke="none"/>
+    <rect x="-15" y="17" width="14" height="16" fill="#d9d2c5" stroke="none"/>
+    <circle cx="-8" cy="23" r="3.6" fill="#8a6e5a" stroke="none"/>
+    <path d="M-14 33C-14 28 -2 28 -2 33Z" fill="#8a6e5a" stroke="none"/>
+    <path d="M3 19h12M3 25h9M-15 40h28M-15 46h19" stroke="#9aa3b5" stroke-width="2.6"/>
+    <rect x="-20" y="0" width="40" height="54" rx="4" stroke-width="2.6"/>
+  </g>
+
+  <!-- sweat -->
+  <path d="M436 70C442 78 444 84 440 88C436 90 432 86 434 80Z" fill="#bfe3f5" stroke-width="2"/>
+  <path d="M452 58C456 64 457 68 454 71C451 72 448 70 449 65Z" fill="#bfe3f5" stroke-width="1.8"/>
+</g>
+</svg>

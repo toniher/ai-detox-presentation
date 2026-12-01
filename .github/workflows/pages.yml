@@ -1,0 +1,45 @@
+name: Deploy slides to Pages
+
+# Disabled for now: runs only when started by hand from the Actions tab.
+# To re-enable automatic deploys, restore the push trigger:
+#  push:
+#    branches: [main, master]
+#    paths: ['docs/**']
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Build slides
+        run: |
+          pip install -r docs/requirements.txt
+          make -C docs revealjs
+          mkdir -p site
+          cp -r docs/_build/revealjs site/latest
+          cp docs/index.html site/index.html
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+
+  # Separate job: https://github.com/actions/deploy-pages/issues/451
+  deploy:
+    needs: build
+    runs-on: ubuntu-24.04
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5

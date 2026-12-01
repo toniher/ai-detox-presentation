@@ -1,0 +1,341 @@
+@use "sass:color";
+@import "template/mixins";
+@import "template/settings";
+
+// Fonts (OFL), served from _static/fonts
+@font-face { font-family: "Bricolage Grotesque"; src: url("fonts/bricolage-grotesque-latin-600-normal.woff2") format("woff2"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "Bricolage Grotesque"; src: url("fonts/bricolage-grotesque-latin-800-normal.woff2") format("woff2"); font-weight: 800; font-display: swap; }
+@font-face { font-family: "Atkinson Hyperlegible Next"; src: url("fonts/atkinson-hyperlegible-next-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Atkinson Hyperlegible Next"; src: url("fonts/atkinson-hyperlegible-next-latin-400-italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Atkinson Hyperlegible Next"; src: url("fonts/atkinson-hyperlegible-next-latin-700-normal.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Caveat"; src: url("fonts/caveat-latin-600-normal.woff2") format("woff2"); font-weight: 600; font-display: swap; }
+
+// Palette: graph paper, ink, pen, marker
+$paper: #e9efee;
+$ink: #0e1b3d;
+$body: #1c2a52;
+$cobalt: #2540e8;
+$marker: #f4e04d;
+$redpen: #d5352b;
+$grid: rgba(14, 27, 61, 0.07);
+
+$backgroundColor: $paper;
+$mainColor: $body;
+$mainFont: "Atkinson Hyperlegible Next", system-ui, sans-serif;
+$mainFontSize: 52px; // canvas is 1920x1080 (see conf.py)
+$headingFont: "Bricolage Grotesque", "Atkinson Hyperlegible Next", sans-serif;
+$headingColor: $ink;
+$headingFontWeight: 800;
+$headingTextTransform: none;
+$headingTextShadow: none;
+$headingLineHeight: 1.05;
+$heading1Size: 2.9em; // dividers and title (## in Markdown)
+$heading2Size: 1.6em; // content slides (### in Markdown)
+$heading3Size: 1.2em;
+$linkColor: $cobalt;
+$linkColorHover: $ink;
+$selectionBackgroundColor: $marker;
+$selectionColor: $ink;
+
+@include dark-bg-text-color($paper);
+
+@import "template/theme";
+
+// Graph paper, behind every light slide
+.reveal-viewport,
+body {
+  background-color: $paper;
+  background-image:
+    linear-gradient($grid 2px, transparent 2px),
+    linear-gradient(90deg, $grid 2px, transparent 2px);
+  background-size: 64px 64px;
+}
+
+.reveal {
+  line-height: 1.38;
+  letter-spacing: 0.005em;
+
+  .slides { text-align: left; }
+  .slides section { padding: 0 3.4em 0 1.2em; box-sizing: border-box; }
+
+  // Content slide titles (### -> h2): heavy, with one short ink rule underneath
+  h2 {
+    letter-spacing: -0.015em;
+    margin: 0 0 0.75em;
+    padding-bottom: 0.32em;
+    position: relative;
+    &::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 2.2em;
+      height: 0.14em;
+      background: $ink;
+    }
+  }
+
+  // Section dividers and title slide
+  section.has-dark-background {
+    h1 {
+      font-size: 2.9em;
+      letter-spacing: -0.025em;
+      max-width: 11em;
+      margin: 0;
+      color: $paper;
+      // Cobalt bar marks a section divider
+      &::before {
+        content: "";
+        display: block;
+        width: 2.2em;
+        height: 0.14em;
+        margin-bottom: 0.5em;
+        background: $cobalt;
+      }
+    }
+    a, strong { color: $marker; }
+    .portada-datos { margin-top: 1.4em; font-size: 0.62em; line-height: 1.35; opacity: 0.9; }
+    .portada-datos p { margin: 0.15em 0; }
+    .subtitulo { font-size: 1.05em; max-width: 24em; margin-top: 1.1em; line-height: 1.3; }
+  }
+
+  // Title slide: the wordmark is the hero
+  .slides > section:first-child h1 {
+    font-size: 5.4em;
+    max-width: none;
+    &::before { display: none; }
+  }
+  .slides > section:first-child .subtitulo { font-size: 1.15em; max-width: 26em; }
+
+  // Strokes that draw themselves once (title underline)
+  .stroke {
+    display: block;
+    width: 9.5em;
+    height: 0.55em;
+    margin-top: 0.2em;
+    path {
+      fill: none;
+      stroke: $marker;
+      stroke-width: 9;
+      stroke-linecap: round;
+      stroke-dasharray: 1;
+      stroke-dashoffset: 0;
+    }
+  }
+  section.present .stroke path { animation: draw 1.1s 0.35s cubic-bezier(0.6, 0, 0.2, 1) both; }
+
+  ul, ol { display: block; margin: 0 0 0 0.9em; }
+  li { margin: 0.38em 0; padding-left: 0.1em; }
+  li::marker { color: $cobalt; font-weight: 700; }
+  ul ul, ol ul { font-size: 0.9em; }
+
+  a { text-decoration: underline; text-decoration-thickness: 0.07em; text-underline-offset: 0.18em; }
+  h1 a, h2 a, h3 a { color: inherit; text-decoration: none; }
+  a:focus-visible { outline: 4px solid $cobalt; outline-offset: 4px; }
+
+  strong { color: $ink; font-weight: 700; }
+  em { font-style: italic; }
+
+  // Marginalia: the one memorable gesture
+  .mark {
+    background: linear-gradient(176deg, transparent 52%, rgba($marker, 0.95) 52%, rgba($marker, 0.95) 94%, transparent 94%);
+    padding: 0 0.12em;
+    margin: 0 -0.12em;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+  }
+  .circle {
+    display: inline-block;
+    padding: 0 0.35em;
+    border: 0.09em solid $cobalt;
+    border-radius: 52% 48% 55% 45% / 58% 50% 50% 42%;
+    transform: rotate(-1.6deg);
+  }
+  .redpen { color: $redpen; font-weight: 700; }
+  .note {
+    font-family: "Caveat", cursive;
+    font-weight: 600;
+    font-size: 1.25em;
+    line-height: 1;
+    color: $cobalt;
+    display: inline-block;
+    transform: rotate(-3deg);
+    margin-left: 0.4em;
+  }
+  .small { font-size: 0.62em; opacity: 0.85; }
+  p.small { margin-top: 1.4em; }
+  p.small.tight { margin-top: 0.6em; }
+
+  // Timeline (a real sequence)
+  .timeline {
+    display: flex;
+    gap: 0.9em;
+    align-items: flex-start;
+    margin-top: 1.2em;
+    > div {
+      flex: 1;
+      border-top: 0.16em solid $ink;
+      padding-top: 0.8em;
+      position: relative;
+      p { margin: 0.1em 0; font-size: 0.85em; line-height: 1.25; }
+      p:first-child {
+        font-family: $headingFont;
+        font-weight: 800;
+        font-size: 1.15em;
+        color: $ink;
+      }
+      &::before {
+        content: "";
+        position: absolute;
+        top: -0.32em;
+        left: 0;
+        width: 0.48em;
+        height: 0.48em;
+        border-radius: 50%;
+        background: $ink;
+      }
+    }
+    > div:last-child {
+      flex: 1.5;
+      border-top-color: $cobalt;
+      &::before { background: $cobalt; width: 0.64em; height: 0.64em; top: -0.4em; }
+      p:first-child { color: $cobalt; }
+    }
+  }
+
+  // Same layout as a sliding scale: the last step is a warning
+  .timeline.slide {
+    margin: 0 0 0.7em;
+    > div:last-child {
+      flex: 1;
+      border-top-color: $redpen;
+      &::before { background: $redpen; }
+      p:first-child { color: $redpen; }
+    }
+  }
+
+  // Check-list: empty boxes to tick this week
+  ul.contains-task-list, ul.task-list { margin-left: 0; }
+  li.task-list-item {
+    list-style: none;
+    margin: 0.5em 0;
+    &::marker { content: ""; }
+    > p { display: flex; align-items: baseline; gap: 0.6em; margin: 0; }
+    input[type="checkbox"] {
+      appearance: none;
+      -webkit-appearance: none;
+      flex: none;
+      font-size: inherit;
+      width: 0.8em;
+      height: 0.8em;
+      margin: 0;
+      border: 0.1em solid $ink;
+      border-radius: 0.14em;
+      background: #fff;
+      transform: translateY(0.1em) rotate(-2deg);
+    }
+    &:nth-child(even) input[type="checkbox"] { transform: translateY(0.1em) rotate(1.5deg); }
+  }
+
+  // Take-home: three statements
+  .takehome {
+    display: flex;
+    gap: 1.1em;
+    margin-top: 0.4em;
+    > div {
+      flex: 1;
+      border-top: 0.16em solid $cobalt;
+      padding-top: 0.5em;
+      p { margin: 0.2em 0; line-height: 1.25; }
+      p:first-child {
+        font-family: $headingFont;
+        font-weight: 800;
+        font-size: 1.3em;
+        letter-spacing: -0.015em;
+        color: $ink;
+      }
+    }
+  }
+
+  // Two columns: text + framed image
+  .cols {
+    display: flex;
+    gap: 1.4em;
+    align-items: center;
+    > * { flex: 1; min-width: 0; }
+    ul { font-size: 0.92em; }
+    img {
+      display: block;
+      max-width: 100%;
+      max-height: 56vh;
+      margin: 0;
+      border: 0.1em solid $ink;
+      box-shadow: 0.3em 0.3em 0 $cobalt;
+      background: #fff;
+    }
+    .credito { font-size: 0.5em; margin: 1em 0 0; opacity: 0.85; }
+  }
+  // Two framed images stacked, each with a handwritten label
+  .cols .pareja {
+    figure {
+      position: relative;
+      margin: 0 0 0.75em;
+      width: fit-content;
+    }
+    img { max-height: 33vh; }
+    figcaption {
+      position: absolute;
+      right: -0.1em;
+      top: -0.55em;
+      font-family: "Caveat", cursive;
+      font-weight: 600;
+      font-size: 1.15em;
+      line-height: 1;
+      color: $cobalt;
+      background: $paper;
+      padding: 0 0.25em;
+      transform: rotate(-3deg);
+    }
+    figcaption.reverse { color: $redpen; }
+    &.solo img { max-height: 64vh; }
+    .credito { margin-top: 0.4em; }
+  }
+
+  // Single centred image (framed print)
+  .figura {
+    text-align: center;
+    img {
+      display: inline-block;
+      max-height: 68vh;
+      margin: 0;
+      border: 0.1em solid $ink;
+      box-shadow: 0.3em 0.3em 0 $cobalt;
+      background: #fff;
+    }
+    .credito { font-size: 0.5em; margin: 0.9em 0 0; opacity: 0.85; }
+  }
+
+  // References: dense, still legible at a distance
+  .refs {
+    columns: 2;
+    column-gap: 1.2em;
+    font-size: 0.5em;
+    ul { margin: 0; }
+    li { break-inside: avoid; margin: 0.3em 0; }
+  }
+
+  blockquote { border-left: 0.14em solid $cobalt; padding-left: 0.8em; background: none; box-shadow: none; width: auto; }
+  code { background: rgba($ink, 0.08); padding: 0.05em 0.3em; border-radius: 0.12em; }
+  .progress { color: $cobalt; height: 8px; }
+  .controls { color: $cobalt; }
+}
+
+@keyframes draw {
+  from { stroke-dashoffset: 1; }
+  to { stroke-dashoffset: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal .slides section { transition: none !important; }
+  .reveal section.present .stroke path { animation: none; }
+}
