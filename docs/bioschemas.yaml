@@ -37,7 +37,7 @@ educationalLevel:
   name: Beginner
 timeRequired:
   "@type": Duration
-  name: PT15M
+  "@value": PT15M
 competencyRequired: No prior AI or programming experience required
 abstract: >-
   Generative AI tools are now part of everyday work. This talk looks at how
