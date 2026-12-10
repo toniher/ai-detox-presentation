@@ -36,3 +36,5 @@ Some tasks stay human, on purpose
 ::::{container} portada-datos
 Toni Hermoso Pulido · Bioinformatics Core Technology Unit, CRG
 ::::
+
+<figure class="qr"><a href="https://toniher.github.io/ai-detox-presentation/"><img src="_static/img/qr-site.svg" alt="QR code linking to https://toniher.github.io/ai-detox-presentation/" width="320" height="320"></a><figcaption>toniher.github.io/ai-detox-presentation</figcaption></figure>

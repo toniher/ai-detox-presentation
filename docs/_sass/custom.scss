@@ -96,6 +96,7 @@ body {
     a, strong { color: $marker; }
     .portada-datos { margin-top: 1.4em; font-size: 0.62em; line-height: 1.35; opacity: 0.9; }
     .portada-datos p { margin: 0.15em 0; }
+    .qr { margin: 1em auto 0; img { width: 320px; height: 320px; margin: 0; } figcaption { font-size: 0.5em; opacity: 0.85; } }
     .subtitulo { font-size: 1.05em; max-width: 24em; margin-top: 1.1em; line-height: 1.3; }
   }
 
