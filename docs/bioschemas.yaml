@@ -1,0 +1,93 @@
+"@context": https://schema.org/
+"@type": LearningResource
+"@id": https://toniher.github.io/ai-detox-presentation/
+"http://purl.org/dc/terms/conformsTo":
+  "@id": https://bioschemas.org/profiles/TrainingMaterial/1.0-RELEASE
+name: "AI Detox: Dealing with AI at work (and beyond) in a healthier way"
+description: >-
+  Slide deck on using generative AI at work in a healthier way: owning and
+  defending your work, avoiding workslop, and keeping some tasks human on purpose.
+keywords:
+  - generative AI
+  - AI literacy
+  - cognitive offloading
+  - workslop
+  - research software
+learningResourceType: presentation
+url: https://toniher.github.io/ai-detox-presentation/
+identifier: https://toniher.github.io/ai-detox-presentation/
+license:
+  "@type": CreativeWork
+  name: All rights reserved
+inLanguage: en
+dateCreated: 2026-12-01
+author:
+  - "@type": Person
+    name: Toni Hermoso Pulido
+    url: https://github.com/toniher
+provider:
+  - "@type": Organization
+    name: Centre for Genomic Regulation (CRG)
+    url: https://www.crg.eu/
+audience:
+  - "@type": Audience
+    audienceType: Research institute staff, including researchers, admin staff and non-specialists
+educationalLevel:
+  "@type": DefinedTerm
+  name: Beginner
+timeRequired:
+  "@type": Duration
+  name: PT15M
+competencyRequired: No prior AI or programming experience required
+abstract: >-
+  Generative AI tools are now part of everyday work. This talk looks at how
+  over-reliance turns cognitive offloading into cognitive surrender, how
+  AI-generated "workslop" shifts effort onto colleagues, and offers a practical
+  detox checklist to stay in charge of your own work.
+about:
+  - "@type": Thing
+    name: Generative artificial intelligence
+  - "@type": Thing
+    name: Digital wellbeing
+teaches:
+  - Recognise cognitive offloading and cognitive surrender when using AI tools
+  - Take ownership of AI-assisted work and be able to defend it
+  - Avoid producing workslop for colleagues
+  - Decide which tasks to keep human on purpose
+mentions:
+  - "@type": CreativeWork
+    name: "When productivity becomes an addiction"
+    url: "https://www.bbc.com/worklife/article/20200807-when-productivity-becomes-an-addiction"
+  - "@type": CreativeWork
+    name: "AI addiction"
+    url: "https://yasmin-fy.github.io/ai-heart-project/articles/ai-addiction/"
+  - "@type": CreativeWork
+    name: "What to do when your colleagues are producing AI slop"
+    url: "https://www.forbes.com/sites/juliakorn/2026/08/11/what-to-do-when-your-colleagues-are-producing-ai-slop/"
+  - "@type": CreativeWork
+    name: "Cognitive Sovereignty and Pre-observational Judgement"
+    url: "https://doi.org/10.31585/jbba-9-2-(3"
+  - "@type": CreativeWork
+    name: "Thinking: fast, slow, and artificial"
+    url: "https://executiveeducation.wharton.upenn.edu/thought-leadership/wharton-at-work/2026/05/thinking-fast-slow-and-artificially/"
+  - "@type": CreativeWork
+    name: "Critical thinking when agents do the work"
+    url: "https://x.com/addyosmani/status/2117512471930167377"
+  - "@type": CreativeWork
+    name: "The Case for Ownership-First Development"
+    url: "https://x.com/fjzeit/status/2111574407814803936"
+  - "@type": CreativeWork
+    name: "Executive Atrophy"
+    url: "https://x.com/din0s_/status/2101913211553427589"
+  - "@type": CreativeWork
+    name: "What is Generative Mansplaining"
+    url: "https://ideachemistry.substack.com/p/what-is-generative-mansplaining"
+  - "@type": CreativeWork
+    name: "The Reverse Centaur's Guide to Life After AI"
+    url: "https://us.macmillan.com/books/9780374621575/thereversecentaursguidetolifeafterai/"
+  - "@type": CreativeWork
+    name: "The Reverse-Centaur's Guide to Criticizing AI"
+    url: "https://pluralistic.net/2025/12/05/pop-that-bubble/"
+  - "@type": CreativeWork
+    name: "The AI bubble and the reverse centaur"
+    url: "https://www.theguardian.com/us-news/ng-interactive/2026/jan/18/tech-ai-bubble-burst-reverse-centaur"

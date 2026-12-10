@@ -2,3 +2,4 @@ myst-parser
 linkify-it-py
 sphinx
 sphinx_revealjs
+sphinx-bioschemas[validate]

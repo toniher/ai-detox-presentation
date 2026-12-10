@@ -24,7 +24,7 @@ jobs:
       - name: Build slides
         run: |
           pip install -r docs/requirements.txt
-          make -C docs revealjs
+          make -C docs revealjs SPHINXOPTS="-W --keep-going"
           mkdir -p site
           cp -r docs/_build/revealjs site/latest
           cp docs/index.html site/index.html

@@ -11,6 +11,7 @@ extensions = [
     "sphinx_revealjs",
     "sphinx_revealjs.ext.footnotes",
     "sphinx_revealjs.ext.sass",
+    "sphinx_bioschemas",
 ]
 
 source_suffix = [".rst", ".md"]
@@ -55,3 +56,9 @@ myst_enable_extensions = [
     "tasklist",
 ]
 suppress_warnings = ["myst.header"]
+
+# -- Bioschemas (JSON-LD in every page head) ----------------------------------
+bioschemas = ["bioschemas.yaml"]
+bioschemas_validate = "strict"
+bioschemas_validate_recommended = "info"
+bioschemas_validate_fetch = True  # download profile spec from BioSchemas GitHub, cached after first fetch
