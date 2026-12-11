@@ -1,11 +1,11 @@
 name: Deploy slides to Pages
 
-# Disabled for now: runs only when started by hand from the Actions tab.
-# To re-enable automatic deploys, restore the push trigger:
-#  push:
-#    branches: [main, master]
-#    paths: ['docs/**']
+# Deploys automatically on pushes to main that touch docs/ (or this workflow);
+# can also be started by hand from the Actions tab.
 on:
+  push:
+    branches: [main, master]
+    paths: ['docs/**', '.github/workflows/pages.yml']
   workflow_dispatch:
 
 permissions:

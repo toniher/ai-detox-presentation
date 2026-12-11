@@ -13,7 +13,15 @@ python -m venv .venv && . .venv/bin/activate
 pip install -r docs/requirements.txt
 cd docs && make revealjs   # output in docs/_build/revealjs
 ```
-Press `S` in the slides for speaker notes. Automatic deploys to GitHub Pages are disabled for now; run the "Deploy slides to Pages" workflow by hand from the Actions tab.
+The "Deploy slides to Pages" workflow runs automatically on pushes to `main` that change `docs/` (or the workflow file); you can also start it by hand from the Actions tab.
+
+## Speaker notes
+Most slides carry speaker notes with extra context, sources and prompts for the room:
+
+- Written in `docs/_sections/*.md` as `{revealjs-notes}` code fences (MyST syntax). A fence belongs to the slide it appears in (the one under the nearest heading above it), so put it after the slide's content, before the next heading.
+- The `RevealNotes` plugin is enabled in `docs/conf.py`, so notes survive the build into `docs/_build/revealjs`.
+- To use them while presenting, open the built slides and press `S`. reveal.js opens a presenter view in a separate window with the current and next slide, your notes and a timer. The audience only sees the main window.
+- Notes never render on the projected slide and are left out of the PDF export.
 
 ## Export to PDF
 Uses reveal.js's built-in print mode, in a Chromium-based browser (Chrome, Chromium, Edge).
@@ -29,5 +37,3 @@ Uses reveal.js's built-in print mode, in a Chromium-based browser (Chrome, Chrom
    - Margins: **None**
    - **Background graphics**: on (otherwise the dark divider slides and the grid paper come out white)
 4. Save. Expect one page per slide (20 slides).
-
-Speaker notes are not included in the PDF.
